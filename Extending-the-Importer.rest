@@ -1,7 +1,7 @@
 Extending The SuperTiled2Unity Importer
 =======================================
 
-.. image:: img/pipeline/custom-importer-header.png
+.. image:: https://github.com/Seanba/SuperTiled2Unity/blob/master/docs/manual/img/pipeline/custom-importer-header.png
 
 **SuperTiled2Unity** strives to build prefabs out of your Tiled maps (\*.txm files) with minimal input from users.
 This is achieved  through `Scripted Importers <https://docs.unity3d.com/Manual/ScriptedImporters.html>`_ which was first added with Unity 2017.
