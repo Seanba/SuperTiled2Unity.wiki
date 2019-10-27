@@ -1,6 +1,3 @@
-Extending The SuperTiled2Unity Importer
-=======================================
-
 .. image:: https://github.com/Seanba/SuperTiled2Unity/blob/master/docs/manual/img/pipeline/custom-importer-header.png
 
 **SuperTiled2Unity** strives to build prefabs out of your Tiled maps (\*.txm files) with minimal input from users.
