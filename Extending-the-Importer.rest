@@ -8,8 +8,10 @@ Every game is different, however, and for projects of some complexity you'll wan
 SuperTiled2Unity gives you two ways to modify generated prefabs. Once hooked up these modifications will become an itegral part of the import process.
 This means the same modifications will applied to your maps, automatically, every time you resave in Tiled.
 
-.. tip::
+  
+   **Tip**:
    If you find you have to modify your imported Tiled maps by hand after every save then this is for you. Automating the pipeline saves you time and frustration.
+  
 
 SuperTiled2Unity provides two ways to modify the import pipeline:
  * Prefab Replacements
@@ -23,7 +25,7 @@ In essence, they replace a :code:`Tiled Object` in your map with a :code:`Prefab
 
 This `Github Repo <https://github.com/Seanba/SuperPrefabReplacement>`_ explains Prefab Replacements in greater detail and provides a working example.
 
-.. tip::
+   **Tip**:
    **Prefab Replacements** are ideal for spawners.
    Also, any custom properties on your :code:`Tiled Object` with a name that matches a field in your prefab's components will be automatically applied.
 
@@ -57,6 +59,6 @@ then it is highly recommended you invest the time needed to up your coding skill
 This `Github Repo <https://github.com/Seanba/SuperMovingPlatform>`_ has a working example of a custom importer (named :code:`TrackCustomImporter`) in action.
 It takes a specially-marked :code:`GameObject` and moves it along a track that was drawn in a Tiled map.
 
-.. tip::
+   Tip:
    **Custom Importers** requires programming but they provide the ideal way to bend the import pipeline to your will.
 
