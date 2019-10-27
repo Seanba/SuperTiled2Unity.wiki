@@ -59,6 +59,6 @@ then it is highly recommended you invest the time needed to up your coding skill
 This `Github Repo <https://github.com/Seanba/SuperMovingPlatform>`_ has a working example of a custom importer (named :code:`TrackCustomImporter`) in action.
 It takes a specially-marked :code:`GameObject` and moves it along a track that was drawn in a Tiled map.
 
-   Tip:
+   **Tip:**
    **Custom Importers** requires programming but they provide the ideal way to bend the import pipeline to your will.
 
