@@ -2,8 +2,6 @@ At the map import level, SuperTiled2Unity has two options for sorting the layers
 
 .. figure:: https://github.com/Seanba/SuperTiled2Unity/blob/master/docs/manual/img/sort/sorting-options.png
    
-  
-
 **Sorting Modes**
 
 .. csv-table::
