@@ -9,8 +9,8 @@ SuperTiled2Unity gives you two ways to modify generated prefabs. Once hooked up 
 This means the same modifications will applied to your maps, automatically, every time you resave in Tiled.
 
   
-   **Tip**:
-   If you find you have to modify your imported Tiled maps by hand after every save then this is for you. Automating the pipeline saves you time and frustration.
+  **Tip**:
+  If you find you have to modify your imported Tiled maps by hand after every save then this is for you. Automating the pipeline saves you time and frustration.
   
 
 SuperTiled2Unity provides two ways to modify the import pipeline:
