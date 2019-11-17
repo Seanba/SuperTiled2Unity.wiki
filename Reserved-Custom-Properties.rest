@@ -21,5 +21,6 @@ These custom properties always have a :code:`unity:` prefix so that they do not 
    ":code:`unity:SortingLayer`", ":code:`string`", "Layers, Tile Objects", "Controls which sorting layer is assigned to the Unity :code:`Renderer` component created for your tilemaps and sprites. The sorting layer name must exist in your project's Tag Manager."
    ":code:`unity:SortingOrder`", ":code:`int`", "Layers, Tile Objects", "Controls which sorting order is applied to the Unity :code:`Renderer` component created for your tilemaps and sprites."
    ":code:`unity:Tag`", ":code:`string`", "Layers, Objects", "Controls which tag is applied to the :code:`GameObject` created for your layers and objects. The tag must exist in your project's Tag Manager."
+   ":code:`unity:z-pos`", ":code:`float`", "Layers", "Allows you to set the z-position of the imported layer. Useful for sorting. See `this repository <https://github.com/Seanba/ST2U_GroundUpSort>`_ for example usage."
 
 
