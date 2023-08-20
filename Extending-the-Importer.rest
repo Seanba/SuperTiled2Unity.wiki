@@ -52,7 +52,7 @@ then it is highly recommended you invest the time needed to up your coding skill
            // You can modify the gameobjects and components any way you wish here
            // Howerver, the results must be deterministic (i.e. the same prefab is created each time)
            var map = args.ImportedSuperMap;
-           Debug.LogFormat("Map '{0}' has been imported.", map.name);
+           Debug.Log($"Map '{map.name}' has been imported.");
        }
    }
 
