@@ -1,6 +1,6 @@
 ![SuperTiled2Unity logo](https://raw.githubusercontent.com/Seanba/seanba.github.io/master/assets/images/st2u-bar-wide.png)
 
-# Welcome to the Super Tiled2Unity wiki
+# Welcome to the Super Tiled2Unity Wiki
 
 **Super Tiled2Unity** is a Unity Package that import files from the popular [Tiled Map Editor](https://www.mapeditor.org/) into your Unity projects.
 
